@@ -10,7 +10,7 @@
 ***
 ## 1. Instalacja
 Obecnie dodatek jeset w wersji alfa i jest niepodpisany przez Mozillę. Aby zainstalowaś:
-- Pobierz najnowszy plik xpi dodatku z tego folderu: [folder z najnowszym plikiem xpi dodatku](https://github.com/oooexec/obrazowanie_wontku/tree/master/najnowszy_gotowy_plik_dodatku)
+- pobierz najnowszy plik xpi dodatku z tego folderu: [folder z najnowszym plikiem xpi dodatku](https://github.com/oooexec/obrazowanie_wontku/tree/master/najnowszy_gotowy_plik_dodatku)
 - **about:config** i ustaw opcję **xpinstall.signatures.required** na **false**
 - przeciągnij plik **xpi** dodatku na okno przeglądarki, po chwili powinien pokazać się komunikat z prośbą o potwierdzenie instalacji
 - nacisnij **Instaluj**
