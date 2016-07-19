@@ -25,4 +25,5 @@ Obecnie dodatek jeset w wersji alfa i jest niepodpisany przez Mozillę. Aby zain
 - naciskając **"Zrób zjęcie wpisowi"** zosanie pobrany zrzut ekranu wpisu, w którym naciśnięto przycisk
 - podczas zamykania oka (wyłączania dodatku), usuwane są wszystkie dodane "przyciski"
 - podczas włączania dodatku, przyciski dodawane są na wszystkich kartach, na których jest otwarty mikroblog
+
 ## 3. Opis jak działa i jak używać panelu konfiguracji dodatku
