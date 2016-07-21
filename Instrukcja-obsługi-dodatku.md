@@ -27,3 +27,6 @@ Obecnie dodatek jeset w wersji alfa i jest niepodpisany przez Mozillę. Aby zain
 - podczas włączania dodatku, przyciski dodawane są na wszystkich kartach, na których jest otwarty mikroblog
 
 ## 3. Opis jak działa i jak używać panelu konfiguracji dodatku
+Panel konfiguracji dodatku, umożliwia włączenie lub wyłączenie działania dodatku. Wykonuje się to  samo co po naciśnięciu na przycisk dodatku (ikona oka).
+* Jeżeli opcja jest zaznaczona, to znaczy, że dodatek jest włączony, i doda przyciski we wpisach na stronach mikroblogu.
+* Jeżeli opcja jest odznaczona, to znaczy, że dodatek pominie dodawanie przycisków we wpisach na stronach mikroblogu.
