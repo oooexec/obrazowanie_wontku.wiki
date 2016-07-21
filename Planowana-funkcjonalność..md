@@ -1,5 +1,5 @@
 # Planowana funkcjonalność
-* [ ] Wersja dla przeglądarki Chrum
+* [ ] Przeportowanie dodatku dla przeglądarki Chrum ![Logo Chruma](https://www.getguru.com/assets/svg/chrome.svg)
 * [ ] Po najechaniu na przycisk, poniżej kursora pojawi się drugi przycisk z opcją wysłania zrobionego zrzutu do jakiegoś serwisu, przechowującego zdjęcia. Wynikiem będzie link skopiowany do schowka.
 * [ ] Menu kontekstowe (pod prawym klawiszem myszy), umożliwiające zrobienie zrzutu wątkowi bez otwirania go.
 * [ ] Automatyczne rozwijanie wątku, spjlerów, ładowanie zdjęć, itp. przed zrobieniem zrzutu i zwinięcie do stanu poprzedniegu po zrobieniu zrzutu.
