@@ -5,4 +5,5 @@
 * [ ] Automatyczne rozwijanie wątku, spjlerów, ładowanie zdjęć, itp. przed zrobieniem zrzutu i zwinięcie do stanu poprzedniegu po zrobieniu zrzutu.
 * [ ] Pasek ładowania obok kursora podczas wykonywania operacji zajmujących czas. (Np. rozwijanie wątku.)
 * [ ] Pasek ładowania zawierający inforjacje o aktualnym stanie.
+* [ ] Wymyślić jakieś sensowne nazwy dla robionych zrzutów ponieważ obecnie nazywane są "test.png"
 * [ ] ... pewnie jescze jakieś funkcje, o których zapomniałem pisząc to, lub, które dopiero przyjdą na myśl.
